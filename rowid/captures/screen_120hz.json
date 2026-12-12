@@ -1,0 +1,114 @@
+{
+ "capture": ".\\captures\\screen_120hz.png",
+ "image_size": [
+  2160,
+  1101
+ ],
+ "rate": 120,
+ "vtotal": 1109,
+ "decoded_words": 6606,
+ "eyes": {
+  "left": {
+   "wrong_eye_words": 0,
+   "fine_A": {
+    "status": "insufficient resolution",
+    "px_per_panel_row": 1.0,
+    "need_px_per_unit": 2.0,
+    "unit_rows": 1
+   },
+   "fine_B": {
+    "status": "insufficient resolution",
+    "px_per_panel_row": 1.0,
+    "need_px_per_unit": 2.0,
+    "unit_rows": 1
+   },
+   "coarse": {
+    "status": "ok",
+    "px_per_panel_row": 1.0,
+    "y0": 217.0,
+    "panel_rows_in_view": [
+     0,
+     882
+    ],
+    "ok_rows": 883,
+    "wrong_rows": 0,
+    "expected_blank_rows": 0,
+    "dark_unexpected_rows": 0,
+    "undecoded_rows": 0,
+    "missing_on_panel": [],
+    "unverified_capture": [],
+    "duplicated": [],
+    "displaced_or_reordered": [],
+    "displacement": [],
+    "order_violations": 0,
+    "wrong_examples": [],
+    "dark_examples": []
+   },
+   "fine_fields_used": 0,
+   "expected_by_scan_model": {
+    "rows_never_shown": [],
+    "band_panel_row": 884
+   },
+   "confirmed_missing_on_panel": [],
+   "single_field_missing_on_panel": [],
+   "confirmed_duplicated": [],
+   "single_field_duplicated": [],
+   "confirmed_displaced_or_reordered": [],
+   "single_field_displaced_or_reordered": [],
+   "unexpected_missing": [],
+   "framing": "only panel rows 0-882 captured; rows outside are not judged",
+   "note": "row-level checks need >= 2 image px per panel row; only coarse (16-row) results apply"
+  },
+  "right": {
+   "wrong_eye_words": 0,
+   "fine_A": {
+    "status": "insufficient resolution",
+    "px_per_panel_row": 1.0,
+    "need_px_per_unit": 2.0,
+    "unit_rows": 1
+   },
+   "fine_B": {
+    "status": "insufficient resolution",
+    "px_per_panel_row": 1.0,
+    "need_px_per_unit": 2.0,
+    "unit_rows": 1
+   },
+   "coarse": {
+    "status": "ok",
+    "px_per_panel_row": 1.0,
+    "y0": 217.0,
+    "panel_rows_in_view": [
+     0,
+     882
+    ],
+    "ok_rows": 883,
+    "wrong_rows": 0,
+    "expected_blank_rows": 0,
+    "dark_unexpected_rows": 0,
+    "undecoded_rows": 0,
+    "missing_on_panel": [],
+    "unverified_capture": [],
+    "duplicated": [],
+    "displaced_or_reordered": [],
+    "displacement": [],
+    "order_violations": 0,
+    "wrong_examples": [],
+    "dark_examples": []
+   },
+   "fine_fields_used": 0,
+   "expected_by_scan_model": {
+    "rows_never_shown": [],
+    "band_panel_row": 884
+   },
+   "confirmed_missing_on_panel": [],
+   "single_field_missing_on_panel": [],
+   "confirmed_duplicated": [],
+   "single_field_duplicated": [],
+   "confirmed_displaced_or_reordered": [],
+   "single_field_displaced_or_reordered": [],
+   "unexpected_missing": [],
+   "framing": "only panel rows 0-882 captured; rows outside are not judged",
+   "note": "row-level checks need >= 2 image px per panel row; only coarse (16-row) results apply"
+  }
+ }
+}

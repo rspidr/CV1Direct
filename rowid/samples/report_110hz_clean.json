@@ -1,0 +1,98 @@
+{
+ "capture": "samples/sample_110hz_clean.png",
+ "image_size": [
+  2818,
+  3128
+ ],
+ "rate": 110,
+ "vtotal": 1204,
+ "decoded_words": 6501,
+ "eyes": {
+  "left": {
+   "wrong_eye_words": 0,
+   "fine_A": {
+    "status": "ok",
+    "px_per_panel_row": 2.6,
+    "y0": 7.25,
+    "panel_rows_in_view": [
+     0,
+     1199
+    ],
+    "ok_rows": 1175,
+    "wrong_rows": 0,
+    "expected_blank_rows": 21,
+    "dark_unexpected_rows": 0,
+    "undecoded_rows": 4,
+    "missing_on_panel": [],
+    "unverified_capture": [
+     213
+    ],
+    "duplicated": [],
+    "displaced_or_reordered": [],
+    "displacement": [],
+    "order_violations": 0,
+    "wrong_examples": [],
+    "dark_examples": []
+   },
+   "fine_B": {
+    "status": "ok",
+    "px_per_panel_row": 2.6,
+    "y0": 1.48,
+    "panel_rows_in_view": [
+     0,
+     1199
+    ],
+    "ok_rows": 1176,
+    "wrong_rows": 0,
+    "expected_blank_rows": 22,
+    "dark_unexpected_rows": 0,
+    "undecoded_rows": 2,
+    "missing_on_panel": [],
+    "unverified_capture": [],
+    "duplicated": [],
+    "displaced_or_reordered": [],
+    "displacement": [],
+    "order_violations": 0,
+    "wrong_examples": [],
+    "dark_examples": []
+   },
+   "coarse": {
+    "status": "ok",
+    "px_per_panel_row": 2.6,
+    "y0": 5.63,
+    "panel_rows_in_view": [
+     0,
+     1199
+    ],
+    "ok_rows": 1176,
+    "wrong_rows": 0,
+    "expected_blank_rows": 22,
+    "dark_unexpected_rows": 0,
+    "undecoded_rows": 2,
+    "missing_on_panel": [],
+    "unverified_capture": [],
+    "duplicated": [],
+    "displaced_or_reordered": [],
+    "displacement": [],
+    "order_violations": 0,
+    "wrong_examples": [],
+    "dark_examples": []
+   },
+   "fine_fields_used": 2,
+   "expected_by_scan_model": {
+    "rows_never_shown": [
+     "209-212"
+    ],
+    "band_panel_row": 967
+   },
+   "confirmed_missing_on_panel": [],
+   "single_field_missing_on_panel": [],
+   "confirmed_duplicated": [],
+   "single_field_duplicated": [],
+   "confirmed_displaced_or_reordered": [],
+   "single_field_displaced_or_reordered": [],
+   "unexpected_missing": [],
+   "framing": "full panel in view"
+  }
+ }
+}

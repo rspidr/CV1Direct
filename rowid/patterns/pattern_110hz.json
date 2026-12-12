@@ -1,0 +1,19 @@
+{
+ "hz": 110,
+ "width": 2160,
+ "rows": 1180,
+ "front_porch": 15,
+ "sync": 2,
+ "back_porch": 7,
+ "vtotal": 1204,
+ "blank": 24,
+ "latch": 222,
+ "band_panel_row": 967,
+ "rows_never_shown": [
+  209,
+  210,
+  211,
+  212
+ ],
+ "note": "Display 1:1 in mode 2160x1180 at 110 Hz (no scaling)."
+}

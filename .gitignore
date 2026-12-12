@@ -1,0 +1,21 @@
+# Generated outputs and machine-local state
+.venv/
+**/__pycache__/
+*.pyc
+**/target/
+**/obj/
+*.zip
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exp
+*.log
+*_log.txt*
+cv1direct-log.txt
+**/backup*/
+# Distribution copies: edit the canonical source instead
+CV1Direct-Standalone/
+cv1direct-menu-package/
+steamvr-shader-backup/

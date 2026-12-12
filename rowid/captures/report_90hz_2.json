@@ -1,0 +1,12 @@
+{
+ "capture": "captures/cam_90hz_2.jpg",
+ "image_size": [
+  2268,
+  4032
+ ],
+ "rate": 90,
+ "vtotal": 1472,
+ "decoded_words": 0,
+ "eyes": {},
+ "undistort_k": -0.55
+}
